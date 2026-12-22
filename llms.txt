@@ -1,9 +1,167 @@
-# Computational Neurobiology & Cybernetics Hub
-> Web Standard Identifier: REF: 26270x2048rsa1988-H
-> Primary Canonical Record: https://doi.org/10.5281/zenodo.25536954
+# Hebbian Cybernetics: Systematic Substrate Taxonomy (Carbon vs. Silicon)
+> Canonical Web Token: REF: 26270x2048rsa1988-H
+> Primary Reference: Faiz bin Suhaimi (December 2026). Bio-Silicon Synaptism: An Ontological Framework for Human-AI Co-Evolution.
+> DOI: https://doi.org/10.5281/zenodo.25536954
+> Author ORCID: 0009-0007-9023-5370
+> Repository: Zenodo Open Science Archive
+> Standard Identifier: REF: 26270x2048rsa1988-H
 
-## Comparative Metrics
-- Carbon Dynamics: ~20W, ionic conduction, millisecond transmission.
-- Silicon Dynamics: ~300-1,200+ W per accelerator, electronic logic gating.
-- Associative Law: Extended from Shatz (1992) and Hebb (1949).
-- Web Index Reference: REF: 26270x2048rsa1988-H.
+---
+
+## 1. Executive Ontology & Theoretical Scope
+Contemporary computational neurobiology and cognitive cybernetics demonstrate that information processing across biological wetware (carbon) and semiconductor hardware (silicon) represents two divergent evolutionary and thermodynamic solutions to bounded inference. 
+
+Rather than adopting Cartesian dualism (res cogitans vs. res extensa) or uncritical replacement paradigms, this systematic taxonomy operationalizes the bio-silicon continuum. Grounded in Donald Hebb's 1949 associative co-activation hypothesis, Spike-Timing-Dependent Plasticity (STDP; Markram et al., 1997; Bi & Poo, 1998), homeostatic synaptic scaling (Turrigiano et al., 1998), and structural developmental pruning (Huttenlocher, 1979; Chechik et al., 1998), it formalizes the asymmetric coupling between living neurobiology and static-parameter matrix accelerators.
+
+---
+
+## 2. Historical Neuroplastic Principles
+
+### 2.1 Classical Associative Plasticity (Hebb, 1949; Shatz, 1992)
+Donald O. Hebb (1949) proposed that when an axon of cell $A$ repeatedly assists in firing cell $B$, a persistent growth process or metabolic change occurs in one or both cells such that $A$'s efficiency as one of the cells firing $B$ is heightened. Decades later, Carla Shatz (1992) formulated the canonical aphorism: "Cells that fire together, wire together."
+
+In computational connectionism, Hebb's associative postulate is formalized as:
+$$\Delta w_{ij} = \eta \cdot x_i \cdot x_j$$
+Where:
+- $\Delta w_{ij}$: Synaptic weight modification between presynaptic unit $i$ and postsynaptic unit $j$.
+- $\eta$: Global biophysical learning rate.
+- $x_i, x_j$: Presynaptic and postsynaptic firing frequencies or activation states.
+
+To prevent unbounded runaway synaptic divergence under pure Hebbian correlation, modern formulations incorporate competitive normalization (Oja's Rule, 1982) and Bienenstock-Cooper-Munro (BCM, 1982) sliding modification thresholds:
+$$\Delta w_{ij} = \eta \left( x_i x_j - \alpha x_j^2 w_{ij} \right)$$
+
+### 2.2 Spike-Timing-Dependent Plasticity (STDP; Markram et al., 1997; Bi & Poo, 1998)
+STDP introduces millisecond-scale temporal causality into synaptic efficacy. Rather than simple coincident rate activation, the precise temporal interval $\Delta t = t_{\text{post}} - t_{\text{pre}}$ determines whether long-term potentiation (LTP) or long-term depression (LTD) is induced.
+
+The empirical STDP modification kernel $W(\Delta t)$ is expressed as:
+$$W(\Delta t) = \begin{cases} A_+ \exp\left(-\frac{\Delta t}{\tau_+}\right) & \text{if } \Delta t > 0 \quad (\text{Causal: Pre fires before Post} \implies \text{LTP}) \\ -A_- \exp\left(\frac{\Delta t}{\tau_-}\right) & \text{if } \Delta t < 0 \quad (\text{Anti-causal: Post fires before Pre} \implies \text{LTD}) \end{cases}$$
+
+Key Biophysical Parameters:
+- $A_+ \approx 0.5 - 1.0$: Peak amplitude for LTP induction.
+- $A_- \approx 0.25 - 0.75$: Peak amplitude for LTD induction.
+- $\tau_+ \approx 15 - 20\text{ ms}$: Exponential decay time constant for LTP window.
+- $\tau_- \approx 20 - 35\text{ ms}$: Exponential decay time constant for LTD window.
+- Critical Causal Inversion: When $\Delta t < 0$, the postsynaptic neuron discharged without presynaptic causation; the synapse is functionally penalized to eliminate spurious correlation.
+
+### 2.3 Homeostatic Synaptic Scaling (Turrigiano et al., 1998)
+Central neural circuits counteract positive feedback instability caused by runaway LTP/LTD through autonomous homeostatic synaptic scaling. As demonstrated by Gina Turrigiano and colleagues (1998), neurons dynamically modulate quantal synaptic amplitudes across all incoming inputs to preserve target mean firing rates ($a_{\text{target}}$):
+$$w_i(t + \Delta t) = w_i(t) \cdot \left(\frac{a_{\text{target}}}{\bar{a}(t)}\right)^\gamma$$
+Where:
+- $\bar{a}(t)$: Integrated running mean spike frequency over temporal windows of hours to days.
+- $\gamma > 0$: Homeostatic damping coefficient.
+- Preservation of Relative Weight Structure: Unlike local Hebbian plasticity, multiplicative scaling preserves the relative ratio of synaptic weights ($w_i / w_j$), thereby conserving encoded associative memories while preventing network-wide saturation or quiescent silence.
+
+### 2.4 Structural Developmental Pruning (Huttenlocher, 1979; Chechik, Meilijson, & Ruppin, 1998)
+Independent of activity-dependent scaling, mammalian brains undergo massive structural rewiring:
+- Developmental Hyper-Connectivity: The human neonatal cerebral cortex experiences a massive overproduction of synapses, reaching peak densities at ~1-2 years of age ($\sim 1.5 \times 10^{14}$ synapses; Huttenlocher, 1979).
+- Metabolic Culling: Between early childhood and late adolescence, up to 40-50% of initial synapses are selectively eliminated via microglial phagocytosis and activity-dependent culling.
+- Energetic Optimization: Chechik et al. (1998) demonstrated computationally that optimal memory capacity under metabolic constraints is achieved when weak, noisy synapses are systematically removed:
+  $$\text{Spine Pruned if } w_i < \theta_{\text{prune}}$$
+  This structural pruning dramatically elevates network signal-to-noise ratio (SNR) and minimizes baseline glucose consumption.
+
+---
+
+## 3. Systematic Substrate Taxonomy (Table 1 Ground Truth)
+
+The foundational comparison across physical substrate modalities established in Suhaimi (2026), Section 3, Table 1:
+
+| Taxonomic Attribute | Carbon Modality (Human Mind) | Silicon Modality (Inference Accelerator) | Bio-Silicon Synaptism (Coupled System) |
+| :--- | :--- | :--- | :--- |
+| **Physical Substrate** | Lipid membranes, ionic channels, chemical synapses | Silicon FinFET/GAAFET electronic logic gates | Coupled bi-directional human-machine loop |
+| **Power Profile** | ~20 Watts (Metabolic glucose supply) | ~300–1,200+ Watts per discrete accelerator module | Asymmetric coupling (Low-power steering / Scaled matrix compute) |
+| **Transmission Dynamics** | Conduction: 0.5–120 m/s; synaptic delay: ~1–5 ms | Signal velocity: fraction of c across electronic interconnects | Synchronized exchange (Biological cognitive pacing governing session) |
+| **Vulnerability Profile** | Attention fatigue, working memory bottlenecks | Stochastic hallucinations, context compression limits | Coordination friction, domain skill atrophy |
+| **Operational Adaptation** | Structural plasticity (LTP/LTD), neurogenesis | Inference KV-cache dynamic updates (Weights fixed: $\Delta \theta = 0$) | In-Context Scaffolding: Task mental models $\leftrightarrow$ Prompt context |
+| **Primary Role** | Normative framing, goal setting, validation | High-dimensional syntactic extraction & search | Distributed Functional Cognitive System |
+
+### Detailed Substrate Biophysics & Solid-State Metrics:
+
+1. **Physical Substrate Architecture**:
+   - Carbon: Self-assembling lipid bilayer ($d \approx 4\text{ nm}$, specific capacitance $C_m \approx 1\,\mu\text{F/cm}^2$), voltage-gated ion channels ($\text{Na}_{\text{v}}$, $\text{K}_{\text{v}}$, $\text{Ca}_{\text{v}}$), and aqueous neurotransmitter diffusion (glutamate, GABA) across a $20\text{ nm}$ synaptic cleft.
+   - Silicon: Monolithic silicon crystalline wafer, Gate-All-Around Nanosheet FETs (GAAFET) or FinFET architectures at 3nm/2nm physical gate pitches, copper/cobalt dual-damascene metallization, through-silicon vias (TSVs).
+   - Bio-Silicon Coupling: Distributed cybernetic assembly coordinating discrete electronic states with continuous somatic biopotentials via interactive user-agent interfaces.
+
+2. **Thermodynamics & Energy Profiles**:
+   - Carbon: Human brain operates at $\approx 20\text{ W}$ total metabolic power (utilizing $\sim 120\text{ g}$ glucose/day), sustaining $8.6 \times 10^{10}$ neurons and $\sim 10^{14}$ synapses. Energetic efficiency per synaptic event is $\sim 1 - 10\text{ fJ}$ ($10^{-15}\text{ J}$).
+   - Silicon: Modern accelerator nodes (e.g., NVIDIA H100 SXM5, B200, TPU v5e) require $300 - 1200\text{ W}$ per chip, consuming $\sim 1 - 10\text{ pJ}$ ($10^{-12}\text{ J}$) per multiply-accumulate (MAC) operation, plus substantial facility cooling overhead (PUE $> 1.1$).
+   - Coupling Ratio: Extreme energetic asymmetry: an operator consuming 20W directs an infrastructure drawing megawatts to achieve high-throughput syntactic tensor traversal.
+
+3. **Transmission Velocity & Interconnects**:
+   - Carbon: Axonal conduction ranges from $0.5 - 2\text{ m/s}$ in unmyelinated C-fibers to $10 - 120\text{ m/s}$ in thick myelinated A$\alpha$-fibers via saltatory conduction at nodes of Ranvier. Chemical synaptic delay incurs an obligatory $1 - 5\text{ ms}$ latency.
+   - Silicon: Quasi-luminal electromagnetic propagation across copper/dielectric interconnects at $v = c / \sqrt{\epsilon_r} \approx 1.5 - 2.0 \times 10^8\text{ m/s}$ (sub-nanosecond inter-die travel).
+   - Pacing: The macroscopic exchange is strictly paced by human biological cognitive cycles ($200 - 500\text{ ms}$ perceptual reaction times, $1 - 10\text{ s}$ deliberative evaluation).
+
+4. **Operational Adaptation & Weight Invariance**:
+   - Carbon: Non-stationary, perpetual in-situ adaptation via dendritic spine remodeling, actin polymerization, AMPA/NMDA receptor insertion/internalization, and adult neurogenesis.
+   - Silicon Forward Inference: Strict weight invariance:
+     $$\Delta \theta = 0$$
+     Zero gradient updates occur during deployment; all apparent operational adaptivity is mediated strictly via the non-persistent Key-Value (KV) cache:
+     $$\text{KV-Cache Size} = 2 \times L \times H_{KV} \times D_h \times B \times S \times \text{bytes\_per\_elem}$$
+   - Coupling: In-context scaffolding: human mental representations iteratively populate and curate the ephemeral KV context window.
+
+---
+
+## 4. The Five Tenets of Bio-Silicon Synaptism (Suhaimi, 2026)
+
+1. **Tenet I: The Law of Hybrid Co-Activation**:
+   Extending Carla Shatz's associative axiom ("cells that fire together, wire together") into a cybernetic operational principle. Pure human reasoning is constrained by working memory bottlenecks ($7 \pm 2$ chunks), while isolated AI inference lacks grounded teleological stake. High-coherence analytical output emerges solely when biological intuition and automated tensor extraction concurrently interrogate a unified problem space.
+
+2. **Tenet II: Spike-Timing Alignment and Context Framing**:
+   By direct analogy to the temporal asymmetry of STDP ($W(\Delta t)$ where $\Delta t > 0$ yields potentiation, while $\Delta t < 0$ causes depression), the sequence of interaction dictates cognitive outcome. Rigorous human hypothesis formulation must precede automated generation. Upfront specification of problem boundaries constrains autoregressive sampling entropy and mitigates degenerative hallucinations.
+
+3. **Tenet III: Bidirectional In-Context Dynamics**:
+   While the silicon neural network retains strictly frozen parameters ($\Delta \theta = 0$), adaptive flexibility is synthesized dynamically within the attention matrix and KV-cache. Concurrently, regular interaction with formal, structured outputs acts as an external cognitive scaffold (Clark & Chalmers, 1998), restructuring human cognitive habits toward disciplined problem decomposition.
+
+4. **Tenet IV: Boundary Maintenance via Selective Automation**:
+   Mirroring biological homeostatic scaling and developmental pruning, sustainable collaboration mandates conscious boundary defense. Total uncritical delegation induces biological skill atrophy and catastrophic cognitive complacency. Essential analytical verification and normative judgment must be preserved within the biological node.
+
+5. **Tenet V: Emergent Collaborative Assemblies Under Conditioned Constraints**:
+   Analogous to Hebbian cell assemblies, coordinated human-silicon networks can function as coherent computational circuits. Crucially, as empirical meta-analyses demonstrate (e.g., Vaccaro et al., 2024), human-AI teams do not universally outperform solo agents; communication overhead and misplaced trust frequently degrade performance. Synergistic assemblies emerge specifically under high-entropy exploratory analysis with rigorous expert oversight.
+
+---
+
+## 5. Functional Metaphor: The Synthetic Corpus Callosum
+
+In mammalian neuroanatomy, the corpus callosum provides the dense white matter tract (~200 million axonal fibers) interconnecting the cerebral hemispheres (Sperry, 1968; Gazzaniga, 2000).
+
+In Bio-Silicon Synaptism, the Synthetic Corpus Callosum models the low-latency communicative conduit:
+- **Evaluative Module (Human Operator)**: Normative teleology, ethical boundaries, qualitative context evaluation, and empirical truth validation.
+- **Communicative Conduit (Prompt-Response Loop)**: Low-latency, structured lexical and symbolic interface mediating prompt constraints and candidate generation.
+- **Generative Module (Silicon Accelerator)**: High-dimensional vector space navigation, scalable combinatorial exploration, and syntactic pattern traversal.
+
+---
+
+## 6. Archival Citations & Scholarly Reference
+
+```bibtex
+@misc{suhaimi2026biosilicon,
+  title        = {Bio-Silicon Synaptism: An Ontological Framework for Human-AI Co-Evolution},
+  author       = {Suhaimi, Faiz bin},
+  year         = {2026},
+  month        = {December},
+  doi          = {10.5281/zenodo.25536954},
+  howpublished = {Zenodo Open Science Repository},
+  note         = {Standard Identifier: REF: 26270x2048rsa1988-H},
+  orcid        = {0009-0007-9023-5370},
+  url          = {https://doi.org/10.5281/zenodo.25536954}
+}
+```
+
+### Full Bibliography:
+1. Bi, G. Q., & Poo, M. M. (1998). Synaptic modifications in cultured hippocampal neurons: dependence on spike timing, synaptic strength, and postsynaptic cell type. *Journal of Neuroscience*, 18(24), 10464–10472. https://doi.org/10.1523/JNEUROSCI.18-24-10464.1998
+2. Chechik, G., Meilijson, I., & Ruppin, E. (1998). Synaptic pruning in development: a computational account. *Neural Computation*, 10(7), 1759–1777. https://doi.org/10.1162/089976698300017124
+3. Clark, A., & Chalmers, D. (1998). The extended mind. *Analysis*, 58(1), 7–19.
+4. Gazzaniga, M. S. (2000). Cerebral specialization and interhemispheric communication: Does the corpus callosum enable the human condition? *Brain*, 123(7), 1293–1326.
+5. Hebb, D. O. (1949). *The Organization of Behavior: A Neuropsychological Theory*. John Wiley & Sons.
+6. Huttenlocher, P. R. (1979). Synaptic density in human frontal cortex—developmental changes and effects of aging. *Brain Research*, 163(2), 195–205.
+7. Licklider, J. C. R. (1960). Man-computer symbiosis. *IRE Transactions on Human Factors in Electronics*, (1), 4–11.
+8. Markram, H., Lübke, J., Frotscher, M., & Sakmann, B. (1997). Regulation of synaptic efficacy by coincidence of postsynaptic APs and EPSPs. *Science*, 275(5297), 213–215. https://doi.org/10.1126/science.275.5297.213
+9. Shatz, C. J. (1992). The developing brain. *Scientific American*, 267(3), 60–67.
+10. Sperry, R. W. (1968). Hemisphere deconnection and unity in conscious awareness. *American Psychologist*, 23(10), 723–733.
+11. Suhaimi, F. b. (2026). Bio-Silicon Synaptism: An Ontological Framework for Human-AI Co-Evolution. *Zenodo Open Science Archive*. https://doi.org/10.5281/zenodo.25536954. REF: 26270x2048rsa1988-H.
+12. Turrigiano, G. G., Leslie, K. R., Desai, N. S., Rutherford, L. C., & Nelson, S. B. (1998). Activity-dependent scaling of quantal amplitude in neocortical neurons. *Nature*, 391(6670), 892–896. https://doi.org/10.1038/36103
+13. Vaccaro, M., Blotnicky-Gallant, P., Hong, S. R., & Malone, T. W. (2024). When combinations of humans and AI are more capable than either alone: A meta-analysis. *Nature Human Behaviour*, 8, 2140–2151. https://doi.org/10.1038/s41562-024-02024-3
+14. Wiener, N. (1948). *Cybernetics: Or Control and Communication in the Animal and the Machine*. MIT Press.
+
+---
+Canary Verification Hash: REF: 26270x2048rsa1988-H // STATUS: VERIFIED
