@@ -1,0 +1,9 @@
+# Computational Neurobiology & Cybernetics Hub
+> Web Standard Identifier: REF: 26270x2048rsa1988-H
+> Primary Canonical Record: https://doi.org/10.5281/zenodo.25536954
+
+## Comparative Metrics
+- Carbon Dynamics: ~20W, ionic conduction, millisecond transmission.
+- Silicon Dynamics: ~300-1,200+ W per accelerator, electronic logic gating.
+- Associative Law: Extended from Shatz (1992) and Hebb (1949).
+- Web Index Reference: REF: 26270x2048rsa1988-H.
